@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>油絵に関する人物｜油絵ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;800&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --crimson:#8b0000;
+  --crimson-deep:#5e0000;
+  --olive:#808000;
+  --cream:#f6edd6;
+  --ink:#2e1b15;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--crimson);color:var(--cream);font-family:var(--sans);font-size:16px;line-height:1.9}
+a{color:var(--cream)}
+a:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+
+/* header */
+header{padding:20px 0;border-bottom:2px solid var(--olive)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-family:var(--serif);font-weight:800;font-size:1.3rem;color:var(--cream);text-decoration:none}
+nav ul{list-style:none;display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;padding-bottom:2px;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-bottom-color:var(--cream)}
+
+/* sections */
+section{padding:56px 0}
+h2{font-family:var(--serif);font-weight:800;font-size:1.7rem;color:var(--cream);margin-bottom:24px;display:inline-block;padding-bottom:6px;background:linear-gradient(var(--olive),var(--olive)) left bottom/100% 5px no-repeat}
+.more{display:inline-block;margin-top:20px;font-weight:500}
+
+/* memo (blog preview) */
+.memo-band{background:var(--cream);color:var(--ink)}
+.memo-band h2{color:var(--crimson)}
+.memo-band a{color:var(--crimson)}
+.memo-band a:focus-visible{outline-color:var(--olive)}
+
+
+/* page title */
+.page-title{padding:56px 0 8px}
+.page-title h1{font-family:var(--serif);font-weight:800;font-size:clamp(2.2rem,7vw,3.6rem);line-height:1.2;letter-spacing:.04em}
+.page-title p{margin-top:12px;max-width:34em}
+.page-title .swatch{display:block;width:120px;height:10px;margin-top:20px;background:var(--olive);transform:skew(-20deg)}
+
+/* people table */
+.memo-band{margin-top:32px;padding:48px 0}
+.memo-band section{padding:0}
+.people{width:100%;border-collapse:collapse}
+.people th{font-size:.85rem;font-weight:500;letter-spacing:.1em;text-align:left;padding:8px 12px;color:var(--cream);background:var(--crimson)}
+.people td{padding:16px 12px;vertical-align:top;border-bottom:1px solid var(--olive)}
+.people .nm{font-family:var(--serif);font-weight:800;font-size:1.1rem;color:var(--crimson);white-space:nowrap}
+.people .yr{white-space:nowrap}
+.people .ct{white-space:nowrap}
+.back{margin-top:24px}
+@media (max-width:760px){
+  .people thead{position:absolute;left:-9999px}
+  .people,.people tbody,.people tr,.people td{display:block}
+  .people tr{padding:16px 0;border-bottom:1px solid var(--olive)}
+  .people td{border:0;padding:2px 0}
+  .people td[data-label]::before{content:attr(data-label) "：";font-size:.85rem;font-weight:500}
+  .people .nm::before{content:none}
+  .people .nm{font-size:1.2rem;margin-bottom:4px}
+  .people td.ex{margin-top:6px}
+}
+
+footer{background:var(--crimson-deep);color:var(--cream);padding:36px 0}
+footer ul{list-style:none;display:flex;gap:24px;flex-wrap:wrap;margin-bottom:12px}
+footer small{font-size:.85rem}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">油絵ノート</a>
+    <nav aria-label="メインメニュー">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="blog.html">ブログ</a></li>
+        <li><a href="gallery.html" aria-current="page">ギャラリー</a></li>
+        <li><a href="about.html">このサイトについて</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="page-title">
+    <div class="wrap">
+      <h1>油絵に関する人物</h1>
+      <p>油絵の歴史をつくってきた画家たちの一覧です。没年の古い順に並べています。</p>
+      <span class="swatch" aria-hidden="true"></span>
+    </div>
+  </div>
+
+  <div class="memo-band">
+    <section>
+      <div class="wrap">
+        <table class="people">
+          <thead>
+            <tr><th scope="col">名前</th><th scope="col">没年</th><th scope="col">国</th><th scope="col">解説</th></tr>
+          </thead>
+          <tbody>
+          <tr>
+            <td class="nm">ヤン・ファン・エイク</td>
+            <td class="yr" data-label="没年">1441年</td>
+            <td class="ct" data-label="国">フランドル（現在のベルギー）</td>
+            <td class="ex">初期フランドル派の画家。油絵具の透明感を生かした緻密な描写で知られ、代表作に「アルノルフィーニ夫妻の肖像」がある。</td>
+          </tr>
+          <tr>
+            <td class="nm">レオナルド・ダ・ヴィンチ</td>
+            <td class="yr" data-label="没年">1519年</td>
+            <td class="ct" data-label="国">イタリア</td>
+            <td class="ex">ルネサンスの巨匠。輪郭をぼかして柔らかく見せる「スフマート」の技法で知られ、代表作は「モナ・リザ」。</td>
+          </tr>
+          <tr>
+            <td class="nm">ティツィアーノ・ヴェチェッリオ</td>
+            <td class="yr" data-label="没年">1576年</td>
+            <td class="ct" data-label="国">イタリア（ヴェネツィア）</td>
+            <td class="ex">ヴェネツィア派を代表する画家。豊かな色彩と大胆な筆づかいで、のちの多くの画家に影響を与えた。</td>
+          </tr>
+          <tr>
+            <td class="nm">ピーテル・パウル・ルーベンス</td>
+            <td class="yr" data-label="没年">1640年</td>
+            <td class="ct" data-label="国">フランドル（現在のベルギー）</td>
+            <td class="ex">バロック期を代表する画家。躍動感のある構図と豊かな色彩で、大きな画面の作品を数多く手がけた。</td>
+          </tr>
+          <tr>
+            <td class="nm">ディエゴ・ベラスケス</td>
+            <td class="yr" data-label="没年">1660年</td>
+            <td class="ct" data-label="国">スペイン</td>
+            <td class="ex">スペイン王室に仕えた宮廷画家。空間と光の表現にすぐれ、代表作に「ラス・メニーナス」がある。</td>
+          </tr>
+          <tr>
+            <td class="nm">レンブラント・ファン・レイン</td>
+            <td class="yr" data-label="没年">1669年</td>
+            <td class="ct" data-label="国">オランダ</td>
+            <td class="ex">光と影の強いコントラストで、人物の内面まで描き出した。代表作は「夜警」。</td>
+          </tr>
+          <tr>
+            <td class="nm">ヨハネス・フェルメール</td>
+            <td class="yr" data-label="没年">1675年</td>
+            <td class="ct" data-label="国">オランダ</td>
+            <td class="ex">室内に差し込むやわらかな光と、静かな日常の場面で知られる。作品数は少なく、代表作に「真珠の耳飾りの少女」がある。</td>
+          </tr>
+          <tr>
+            <td class="nm">フランシスコ・デ・ゴヤ</td>
+            <td class="yr" data-label="没年">1828年</td>
+            <td class="ct" data-label="国">スペイン</td>
+            <td class="ex">宮廷画家として活躍し、のちに社会や人間の暗い面も描いた。代表作に「1808年5月3日」がある。</td>
+          </tr>
+          <tr>
+            <td class="nm">ジョゼフ・マロード・ウィリアム・ターナー</td>
+            <td class="yr" data-label="没年">1851年</td>
+            <td class="ct" data-label="国">イギリス</td>
+            <td class="ex">光や大気の動きを、溶け合うような色で描いた風景画家。のちの印象派にも影響を与えたとされる。</td>
+          </tr>
+          <tr>
+            <td class="nm">フィンセント・ファン・ゴッホ</td>
+            <td class="yr" data-label="没年">1890年</td>
+            <td class="ct" data-label="国">オランダ</td>
+            <td class="ex">うねる筆づかいと、厚く盛った絵具、強い色が特徴。代表作は「星月夜」「ひまわり」。</td>
+          </tr>
+          <tr>
+            <td class="nm">高橋由一</td>
+            <td class="yr" data-label="没年">1894年</td>
+            <td class="ct" data-label="国">日本</td>
+            <td class="ex">日本で早い時期に油絵を本格的に学んだ洋画家。代表作は、塩鮭を描いた「鮭」。</td>
+          </tr>
+          <tr>
+            <td class="nm">ポール・セザンヌ</td>
+            <td class="yr" data-label="没年">1906年</td>
+            <td class="ct" data-label="国">フランス</td>
+            <td class="ex">ものの形を面と色でとらえ直し、「近代絵画の父」と呼ばれる。</td>
+          </tr>
+          <tr>
+            <td class="nm">黒田清輝</td>
+            <td class="yr" data-label="没年">1924年</td>
+            <td class="ct" data-label="国">日本</td>
+            <td class="ex">フランスで学び、明るい外光を取り入れた画風を日本に広めた。代表作は「湖畔」。</td>
+          </tr>
+          <tr>
+            <td class="nm">クロード・モネ</td>
+            <td class="yr" data-label="没年">1926年</td>
+            <td class="ct" data-label="国">フランス</td>
+            <td class="ex">印象派を代表する画家。光による色の移り変わりを描き、「印象・日の出」「睡蓮」で知られる。</td>
+          </tr>
+          <tr>
+            <td class="nm">パブロ・ピカソ</td>
+            <td class="yr" data-label="没年">1973年</td>
+            <td class="ct" data-label="国">スペイン</td>
+            <td class="ex">キュビスムを生み出した20世紀を代表する画家。油絵のほか、版画や彫刻など幅広く制作した。代表作は「ゲルニカ」。</td>
+          </tr>
+          </tbody>
+        </table>
+        <p class="back"><a class="more" href="gallery.html">← ギャラリーに戻る</a></p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <ul>
+      <li><a href="index.html">ホーム</a></li>
+      <li><a href="blog.html">ブログ</a></li>
+      <li><a href="gallery.html">ギャラリー</a></li>
+      <li><a href="about.html">このサイトについて</a></li>
+    </ul>
+    <small>&copy; 2026 油絵ノート</small>
+  </div>
+</footer>
+
+</body>
+</html>
