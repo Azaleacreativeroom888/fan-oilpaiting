@@ -53,14 +53,17 @@ h2{font-family:var(--serif);font-weight:800;font-size:1.7rem;color:var(--cream);
 /* people table */
 .memo-band{margin-top:32px;padding:48px 0}
 .memo-band section{padding:0}
-.people{width:100%;border-collapse:collapse}
+.memo-band .wrap{max-width:1120px}
+.people{width:100%;border-collapse:collapse;table-layout:fixed}
 .people th{font-size:.85rem;font-weight:500;letter-spacing:.1em;text-align:left;padding:8px 12px;color:var(--cream);background:var(--crimson)}
 .people td{padding:16px 12px;vertical-align:top;border-bottom:1px solid var(--olive)}
-.people .nm{font-family:var(--serif);font-weight:800;font-size:1.1rem;color:var(--crimson);white-space:nowrap}
+.people .nm{font-family:var(--serif);font-weight:800;font-size:1.1rem;color:var(--crimson);overflow-wrap:anywhere}
 .people .yr{white-space:nowrap}
-.people .ct{white-space:nowrap}
+.people .ct{overflow-wrap:anywhere}
 .back{margin-top:24px}
 @media (max-width:760px){
+  .people{table-layout:auto}
+  .people colgroup{display:none}
   .people thead{position:absolute;left:-9999px}
   .people,.people tbody,.people tr,.people td{display:block}
   .people tr{padding:16px 0;border-bottom:1px solid var(--olive)}
@@ -107,6 +110,7 @@ footer small{font-size:.85rem}
     <section>
       <div class="wrap">
         <table class="people">
+          <colgroup><col style="width:19%"><col style="width:8%"><col style="width:15%"><col style="width:58%"></colgroup>
           <thead>
             <tr><th scope="col">名前</th><th scope="col">没年</th><th scope="col">国</th><th scope="col">解説</th></tr>
           </thead>
